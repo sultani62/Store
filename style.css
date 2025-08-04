@@ -1,0 +1,222 @@
+#section-hero{
+     background-color: #fdf5e0;
+        background-image: url(img/Hero-photo-removebg-preview.png);
+        background-repeat: no-repeat;
+        background-position: 700px;
+}
+
+
+
+
+
+#btn-hero{
+    border: 0;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background-color: #ffeb8c;
+    margin-top: 4rem;
+    margin-bottom: 1rem;
+    
+
+}
+#best-deals{
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+.Icons-hero{
+   font-size: 4rem;
+   margin-left: 1rem;
+}
+.Icons-hero-1{
+   font-size: 3.5rem;
+}
+.card-hight{
+    height: 50vh;
+}
+#arrow-style{
+    background-color: #ffffff; border-radius: 10px;padding: 1px 10px;
+}
+#arrow-style1{
+    background-color: #ffeb8c; border-radius: 10px;padding: 1px 10px;
+}
+#qoutation{
+    position: absolute;
+   font-size: 2rem;
+   padding: 0.5rem;
+   background-color: #ffeb8c;
+   border-radius: 50%;
+   left: 0px;
+   top: 10px;
+}
+#arrow-style2{
+       background-color: #ffeb8c; border-radius: 10px;padding: 1px 10px;
+}
+    /* Footer */
+    .footer-section {
+      background-color: #fff;
+      padding: 40px 0;
+    }
+    .footer-links a {
+      display: block;
+      color: #555;
+      margin-bottom: 8px;
+      font-size: 14px;
+      transition: color 0.3s ease;
+    }
+    .footer-links a:hover {
+      color: #000;
+      text-decoration: underline;
+    }
+    .footer-bottom {
+      background: #e4e2de;
+      padding: 10px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    /* Icon box & Explore card */
+    .icon-box, .explore-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+    }
+    .icon-box i {
+      color: #000;
+    }
+    #section-hero {
+        background-color: #fdf5e0;
+        background-image: url('img/Hero-photo-removebg-preview.png');
+        background-repeat: no-repeat;
+        background-position: right 10% center;
+        background-size: 45%;
+        padding: 80px 0;
+      }
+
+      @media (max-width: 992px) {
+        #section-hero {
+          background-size: 50%;
+        }
+      }
+
+      @media (max-width: 768px) {
+        #section-hero {
+          background-size: 60%;
+          background-position: center top;
+          text-align: center;
+        }
+      }
+
+      @media (max-width: 576px) {
+        #section-hero {
+          background-image: none;
+          padding: 60px 20px;
+        }
+      }
+
+      /* Responsive Heading */
+      #best-deals {
+        font-size: clamp(2rem, 6vw, 3.5rem);
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      /* Button */
+      #btn-hero {
+        border: none;
+        padding: 10px 15px;
+        border-radius: 20px;
+        background-color: #ffeb8c;
+        color: #000;
+        font-weight: 500;
+        margin-top: 1.5rem;
+        margin-bottom: 1rem;
+      }
+
+      /* Quotation Icon - Fixed Layout */
+      .quote-wrapper {
+        position: relative;
+        display: inline-block;
+      }
+      #qoutation {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #ffeb8c;
+        border-radius: 50%;
+        font-size: 1.5rem;
+        margin-right: 10px;
+      }
+
+      /* Arrow Buttons */
+      .arrow-btn {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 2px 10px;
+      }
+      .arrow-btn-warning {
+        background-color: #ffeb8c;
+        border-radius: 10px;
+        padding: 2px 10px;
+      }
+
+      /* Explore Section Image Height */
+      .explore-img {
+        height: 180px;
+        object-fit: cover;
+      }
+
+      /* Card Hover Effect */
+      .card {
+        transition: transform 0.2s, box-shadow 0.2s;
+        height: 100%;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      }
+
+      /* Footer Bottom */
+      .footer-bottom {
+        background-color: #e4e2de;
+        padding: 10px;
+        text-align: center;
+        font-size: 0.875rem;
+      }
+
+      /* Fix body background */
+      body {
+        background-image: url('img/your-image.jpg');
+        background-repeat: no-repeat;
+        background-position: left center;
+        background-size: contain;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          background: #fdf5e0;
+        }
+      }
+
+      /* Icon box */
+      .icon-box {
+        background: #fff;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+      }
